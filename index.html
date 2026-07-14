@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>duncee.com</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="extreme-left-gif">
+        <img src="images/speed_geeking_out.gif" alt="Speed Geeking Out" class="speed-gif-img">
+    </div>
+
+    <div class="header-container">
+        <img src="https://r73.cooltext.com/rendered/cooltext512027664680585.gif" alt="welcome to duncee.com" class="fire-image">
+    </div>
+
+    <div class="screen-layout">
+        
+        <div class="layout-column column-left">
+            <div class="retro-player grid-item video-box-pie">
+                <div class="player-title">🥧 baked_pie.mp4</div>
+                <div class="video-screen">
+                    <video id="pieVideo" loop src="./videos/SaveClip.App_AQP59ReNXyJlIhDQQwLDvhVXCfmzgdsXq1Z7GX3PBrI5JKnc83kY4gw0HQjxSF8bLevpga2zSKlDvOncpd1ASXakaGNeNLDjf2Zh2UY_online-video-cutter.com.mp4"></video>
+                </div>
+                <div class="player-controls">
+                    <button class="retro-btn" id="piePlayBtn">▶ Play</button>
+                    <div class="progress-container" id="pieProgressContainer">
+                        <div class="progress-bar" id="pieProgressBar"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="retro-player grid-item audio-box">
+                <div class="player-title">🔊 mafia flute.wav</div>
+                <audio id="mafiaAudio" loop src="./sounds/mafia flute.wav"></audio>
+                <div class="player-controls">
+                    <button class="retro-btn" id="audioPlayBtn">▶ Play</button>
+                    <div class="progress-container" id="audioProgressContainer">
+                        <div class="progress-bar" id="audioProgressBar"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="retro-player grid-item video-box-horse">
+                <div class="player-title">🐎 horse_in_hood.mp4</div>
+                <div class="video-screen horse-screen">
+                    <video id="horseVideo" loop src="./videos/SaveClip.App_AQNQyNXn1WMToFVM3XviKf7Xx5GjzQ_6mjsoIvKFqBBMhvtVe-LWYkr2ZCaFhMde75cdpukH_lRSW7A8faxGAkGvydDof4ZFOWfkiAA.mp4"></video>
+                </div>
+                <div class="player-controls">
+                    <button class="retro-btn" id="horsePlayBtn">▶ Play</button>
+                    <div class="progress-container" id="horseProgressContainer">
+                        <div class="progress-bar" id="horseProgressBar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="layout-column column-center">
+            
+            <div class="notepad-window grid-item notepad-box" id="notepadWindow">
+                <div class="notepad-header">
+                    <span class="notepad-title">📝 here's what you can expect - Notepad</span>
+                    <div class="notepad-controls">
+                        <span class="notepad-btn" id="notepadMinBtn">—</span>
+                        <span class="notepad-btn" id="notepadMaxBtn">🔳</span>
+                        <span class="notepad-btn close-btn-mock">X</span>
+                    </div>
+                </div>
+                <div class="notepad-menu">File Edit Format View Help</div>
+                <div class="notepad-body-wrapper">
+                    <div class="notepad-editable-content" id="notepadTextarea" contenteditable="true" spellcheck="false">
+<div>shit</div>
+<div>more shit</div>
+<div><s>even more shit</s> saul goldman<span class="notepad-cursor">|</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="notepad-shortcut-icon" id="notepadShortcut" style="display: none;">
+                <img src="https://win98icons.alexmeub.com/icons/png/notepad-1.png" alt="Notepad Icon">
+                <span>expectations.txt</span>
+            </div>
+
+            <div class="retro-player grid-item video-box-saul">
+                <div class="player-title">🎬 saul goldman.mp4</div>
+                <div class="video-screen saul-screen-original">
+                    <video id="saulVideo" loop src="./videos/saul goldmna.mp4"></video>
+                </div>
+                <div class="player-controls">
+                    <button class="retro-btn" id="videoPlayBtn">▶ Play</button>
+                    <div class="progress-container" id="videoProgressContainer">
+                        <div class="progress-bar" id="videoProgressBar"></div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="saulBtn">click for gold</button>
+        </div>
+
+        <div class="layout-column column-right">
+            <div class="retro-player grid-item fidget-box">
+                <div class="player-title">⚡ FUN AREA v2.0</div>
+                <div class="fidget-container">
+                    
+                    <div class="fidget-row" id="volumeARow">
+                        <label>Volume A:</label>
+                        <input type="range" min="0" max="100" value="50" class="fidget-slider" id="volumeASlider">
+                    </div>
+                    <div class="fidget-row">
+                        <label>Volume B:</label>
+                        <input type="range" min="0" max="100" value="80" class="fidget-slider">
+                    </div>
+
+                    <hr class="fidget-divider">
+
+                    <div class="fidget-buttons-row">
+                        <button class="retro-btn spam-btn" id="popBtn">💥 MASH ME</button>
+                        
+                        <div class="toggle-container">
+                            <span class="toggle-label">Don't Touch:</span>
+                            <div class="drag-track" id="dragTrack">
+                                <div class="drag-handle" id="dragHandle"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="knobs-row">
+                        <div class="knob-container">
+                            <span class="knob-label"> Bass Trim</span>
+                            <div class="rotary-knob" id="knob1">
+                                <div class="knob-pointer"></div>
+                            </div>
+                        </div>
+                        <div class="knob-container">
+                            <span class="knob-label">Gain Multiplier</span>
+                            <div class="rotary-knob" id="knob2">
+                                <div class="knob-pointer"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr class="fidget-divider">
+
+                    <div class="led-wrapper">
+                        <span class="led-title">Lights:</span>
+                        <div class="led-grid">
+                            <div class="led-light red-led" id="led1"></div>
+                            <div class="led-light green-led" id="led2"></div>
+                            <div class="led-light blue-led" id="led3"></div>
+                            <div class="led-light yellow-led" id="led4"></div>
+                            <div class="led-light cyan-led" id="led5"></div>
+                            <div class="led-light magenta-led" id="led6"></div>
+                            <div class="led-light orange-led" id="led7"></div>
+                            <div class="led-light white-led" id="led8"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="retro-player grid-item video-box-magic">
+                <div class="player-title">🧩 mc_gick.mp4</div>
+                <div class="video-screen">
+                    <video id="magicVideo" loop src="./videos/01.03.2026_17.30.44_REC (1).mp4"></video>
+                </div>
+                <div class="player-controls">
+                    <button class="retro-btn" id="magicPlayBtn">▶ Play</button>
+                    <div class="progress-container" id="magicProgressContainer">
+                        <div class="progress-bar" id="magicProgressBar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="saulOverlay" class="overlay">
+        <img class="overlay-img" src="images/Saul.webp" alt="Saul Goodman">
+    </div>    
+
+    <audio id="fidgetPopSound" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-84.wav"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
